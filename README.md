@@ -18,7 +18,7 @@ This project demonstrates:
 
 ##  Live Demo
 
- https://your-live-link-here.com
+ https://devkumar3631.github.io/tooltip-ui/
 
 ---
 
